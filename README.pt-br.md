@@ -22,6 +22,8 @@ O projeto modela a associação entre **Alunos (`Aluno`)** e **Turmas (`Turma`)*
 
 ```text
 SCA_TP4/
+├── assets/
+│   └── diagrama-classes.png  # Imagem do Diagrama de Classes usado como referência para o desenvolvimento do SCA
 ├── Models/
 │   ├── Aluno.cs              # Entidade Aluno (idAluno, nome)
 │   └── Turma.cs              # Entidade Turma (idTurma, nome, alunos, aberta) e regras de domínio
@@ -41,6 +43,12 @@ SCA_TP4/
 ├── README.md
 └── README.pt-br.md
 ```
+
+---
+
+## 📐 Diagrama de Classes
+
+![Diagrama de Classes](assets/diagrama-classes.png)
 
 ---
 

@@ -22,6 +22,8 @@ The project models the relationship between **Students (`Aluno`)** and **Classes
 
 ```text
 SCA_TP4/
+├── assets/
+│   └── diagrama-classes.png  # Image of the Class Diagram used as reference for SCA development
 ├── Models/
 │   ├── Aluno.cs              # Student entity (idAluno, nome)
 │   └── Turma.cs              # Class entity (idTurma, nome, alunos, aberta) & domain rules
@@ -41,6 +43,12 @@ SCA_TP4/
 ├── README.md
 └── README.pt-br.md
 ```
+
+---
+
+## 📐 Class Diagram
+
+![Class Diagram](assets/diagrama-classes.png)
 
 ---
 
