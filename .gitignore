@@ -55,3 +55,18 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# IDEs (Visual Studio, Rider, VS Code)
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Documentação acadêmica local (caso mantenha dentro da pasta do projeto)
+college_documentation/
